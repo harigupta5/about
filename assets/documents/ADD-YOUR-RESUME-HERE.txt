@@ -1,0 +1,1 @@
+Add your real CV as resume.pdf in this folder. The View my CV link expects assets/documents/resume.pdf.
